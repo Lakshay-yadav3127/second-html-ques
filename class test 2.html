@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+    <style>
+  
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #333333;
+            margin: 10px;
+            padding: 5px;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        footer {
+            
+            display: block;
+            background-color: #1e293b;
+            color: #ffffff;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            margin-top: 30px;
+        }
+
+        h1, h2, h3 {
+            margin-top: 0;
+        }
+
+        
+        #main-header {
+            background-color: #2563eb;
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 4px solid #1d4ed8;
+        }
+
+        #nav-menu {
+            margin-top: 15px;
+        }
+
+        #profile-section {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+       
+        .profile-card {
+           
+            width: 600px;
+            min-height: 500px;
+            padding: 25px;
+            border: 2px solid #cbd5e1;
+            margin: 20px auto;
+            
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+       
+        
+     
+        .nav-link {
+            display: inline-block;
+            color: #ffffff;
+            background-color: #1d4ed8;
+            padding: 8px 16px;
+            margin: 0 5px;
+
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        .nav-link:hover {
+            background-color: #1e40af;
+        }
+
+      
+        .badge-inline {
+            display: inline;
+            color: #2563eb;
+            font-weight: bold;
+            font-size: 14px;
+            background-color: #eff6ff;
+            padding: 2px 6px;
+            border: 1px solid #bfdbfe;
+        }
+
+ 
+        .profile-img {
+            display: block;
+            margin: 0 auto 15px auto;
+            border: 3px solid #2563eb;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .student-title {
+            text-align: center;
+            font-size: 24px;
+            color: #1e293b;
+        }
+
+        .course-name {
+            text-align: center;
+            font-size: 16px;
+            color: #64748b;
+            margin-bottom: 20px;
+        }
+
+        .bio {
+            font-size: 15px;
+            line-height: 1.6;
+            text-align: justify;
+            background-color: #f8fafc;
+            padding: 12px;
+            border-left: 4px solid #2563eb;
+            margin-bottom: 20px;
+        }
+
+        .skills-list, .goals-list {
+            font-size: 15px;
+            line-height: 1.8;
+            padding-left: 20px;
+        }
+    </style>
+</head>
+<body>
+
+   
+    <header id="main-header">
+        <h1>Student Profile</h1>
+        <nav id="nav-menu">
+            
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#goals" class="nav-link">Goals</a>
+        </nav>
+    </header>
+
+
+    <main>
+        <section id="profile-section">
+
+            <article class="profile-card">
+                
+
+                <img 
+                    src="LAKSHAYYYY.jpg"
+                    alt="Profile Picture of Alex Morgan" 
+                    width="150" 
+                    height="150" 
+                    title="lakshay-student photo"
+                    class="profile-img"
+                >
+
+                <h2 class="student-title">lakshay</h2>
+                <p class="course-name">
+                    Course: Btech Computer Science <span class="badge-inline">(Year 1)</span>
+                </p>
+
+                <section id="about">
+                    <h3>About Me</h3>
+                    <p class="bio">
+                        Passionate computer science student with a strong foundation in front-end web development, algorithm design, and UI/UX design principles. Dedicated to writing clean code and creating modern, user-friendly digital experiences.
+                    </p>
+                </section>
+
+                <section id="skills">
+                    <h3>Technical Skills</h3>
+
+                    <ul class="skills-list">
+                        <li>HTML5 & Semantic Web Standards</li>
+                        <li>CSS3, Flexbox, Box Model Layouts</li>
+                        <li>JavaScript (ES6+) Fundamentals</li>
+                        <li>Git  Version Control</li>
+                    </ul>
+                </section>
+
+                <section id="goals">
+                    <h3>Career  Learning Goals</h3>
+
+                    <ol class="goals-list">
+                        <li>Master modern JavaScript frameworks (React and Vue.js).</li>
+                        <li>Complete a full-stack web development internship.</li>
+                        <li>Build an open-source web application portfolio project.</li>
+                        <li>Secure a full-time position as a Junior Front-End Developer.</li>
+                    </ol>
+                </section>
+
+            </article>
+        </section>
+    </main>
+
+
+    <footer>
+        <p>  thank you</p>
+    </footer>
+
+</body>
+</html>
